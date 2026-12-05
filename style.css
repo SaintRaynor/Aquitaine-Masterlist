@@ -1,5 +1,5 @@
 /* =========================================
-   HOUSE OF AQUITAINE — WHITE & CRIMSON CSS
+   HOUSE OF AQUITAINE
    ========================================= */
 
 :root {
@@ -56,15 +56,24 @@ body {
   gap: 18px;
 }
 
-.flag-badge {
+.logo-badge {
   background: #ffffff;
   border: 2px solid var(--crimson-border);
   border-radius: 10px;
-  padding: 6px;
+  padding: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.crest-img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
 }
 
 .eyebrow {
